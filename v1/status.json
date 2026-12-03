@@ -2,8 +2,8 @@
  "campuses": {
   "ucb": {
    "status": "ok",
-   "checked_at": "2026-12-03T11:31:02+00:00",
-   "last_success": "2026-12-03T11:31:02+00:00",
+   "checked_at": "2026-12-03T13:30:27+00:00",
+   "last_success": "2026-12-03T13:30:27+00:00",
    "consecutive_failures": 0,
    "days": {
     "2026-12-03": {
@@ -11,26 +11,6 @@
      "reason": null
     },
     "2026-12-04": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-05": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-06": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-07": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-08": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-09": {
      "status": "ok",
      "reason": null
     }
@@ -38,8 +18,8 @@
   },
   "ucla": {
    "status": "ok",
-   "checked_at": "2026-12-03T11:31:02+00:00",
-   "last_success": "2026-12-03T11:31:02+00:00",
+   "checked_at": "2026-12-03T13:30:27+00:00",
+   "last_success": "2026-12-03T13:30:27+00:00",
    "consecutive_failures": 0,
    "days": {
     "2026-12-03": {
@@ -47,22 +27,6 @@
      "reason": null
     },
     "2026-12-04": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-05": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-06": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-07": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-08": {
      "status": "ok",
      "reason": null
     }
@@ -70,8 +34,8 @@
   },
   "ucsb": {
    "status": "ok",
-   "checked_at": "2026-12-03T11:31:02+00:00",
-   "last_success": "2026-12-03T11:31:02+00:00",
+   "checked_at": "2026-12-03T13:30:27+00:00",
+   "last_success": "2026-12-03T13:30:27+00:00",
    "consecutive_failures": 0,
    "days": {
     "2026-12-03": {
@@ -79,26 +43,6 @@
      "reason": null
     },
     "2026-12-04": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-05": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-06": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-07": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-08": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-09": {
      "status": "ok",
      "reason": null
     }
@@ -106,8 +50,8 @@
   },
   "ucsc": {
    "status": "ok",
-   "checked_at": "2026-12-03T11:31:02+00:00",
-   "last_success": "2026-12-03T11:31:02+00:00",
+   "checked_at": "2026-12-03T13:30:27+00:00",
+   "last_success": "2026-12-03T13:30:27+00:00",
    "consecutive_failures": 0,
    "days": {
     "2026-12-03": {
@@ -115,26 +59,6 @@
      "reason": null
     },
     "2026-12-04": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-05": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-06": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-07": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-08": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-09": {
      "status": "ok",
      "reason": null
     }
@@ -142,8 +66,8 @@
   },
   "ucr": {
    "status": "ok",
-   "checked_at": "2026-12-03T11:31:02+00:00",
-   "last_success": "2026-12-03T11:31:02+00:00",
+   "checked_at": "2026-12-03T13:30:27+00:00",
+   "last_success": "2026-12-03T13:30:27+00:00",
    "consecutive_failures": 0,
    "days": {
     "2026-12-03": {
@@ -151,26 +75,6 @@
      "reason": null
     },
     "2026-12-04": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-05": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-06": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-07": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-08": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-09": {
      "status": "ok",
      "reason": null
     }
@@ -178,8 +82,8 @@
   },
   "ucsd": {
    "status": "ok",
-   "checked_at": "2026-12-03T11:31:02+00:00",
-   "last_success": "2026-12-03T11:31:02+00:00",
+   "checked_at": "2026-12-03T13:30:27+00:00",
+   "last_success": "2026-12-03T13:30:27+00:00",
    "consecutive_failures": 0,
    "days": {
     "2026-12-03": {
@@ -187,26 +91,6 @@
      "reason": null
     },
     "2026-12-04": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-05": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-06": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-07": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-08": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-09": {
      "status": "ok",
      "reason": null
     }
@@ -214,8 +98,8 @@
   },
   "ucd": {
    "status": "ok",
-   "checked_at": "2026-12-03T11:31:02+00:00",
-   "last_success": "2026-12-03T11:31:02+00:00",
+   "checked_at": "2026-12-03T13:30:27+00:00",
+   "last_success": "2026-12-03T13:30:27+00:00",
    "consecutive_failures": 0,
    "days": {
     "2026-12-03": {
@@ -223,10 +107,6 @@
      "reason": null
     },
     "2026-12-04": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-05": {
      "status": "ok",
      "reason": null
     }
@@ -234,8 +114,8 @@
   },
   "uci": {
    "status": "ok",
-   "checked_at": "2026-12-03T11:31:02+00:00",
-   "last_success": "2026-12-03T11:31:02+00:00",
+   "checked_at": "2026-12-03T13:30:27+00:00",
+   "last_success": "2026-12-03T13:30:27+00:00",
    "consecutive_failures": 0,
    "days": {
     "2026-12-03": {
@@ -243,26 +123,6 @@
      "reason": null
     },
     "2026-12-04": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-05": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-06": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-07": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-08": {
-     "status": "ok",
-     "reason": null
-    },
-    "2026-12-09": {
      "status": "ok",
      "reason": null
     }
@@ -270,8 +130,8 @@
   },
   "ucm": {
    "status": "ok",
-   "checked_at": "2026-12-03T11:31:02+00:00",
-   "last_success": "2026-12-03T11:31:02+00:00",
+   "checked_at": "2026-12-03T13:30:27+00:00",
+   "last_success": "2026-12-03T13:30:27+00:00",
    "consecutive_failures": 0,
    "days": {
     "2026-12-03": {
@@ -281,13 +141,9 @@
     "2026-12-04": {
      "status": "ok",
      "reason": null
-    },
-    "2026-12-05": {
-     "status": "ok",
-     "reason": null
     }
    }
   }
  },
- "generated_at": "2026-12-03T11:31:02+00:00"
+ "generated_at": "2026-12-03T13:30:27+00:00"
 }
