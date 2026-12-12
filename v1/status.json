@@ -2,15 +2,35 @@
  "campuses": {
   "ucb": {
    "status": "ok",
-   "checked_at": "2026-12-12T05:30:25+00:00",
-   "last_success": "2026-12-12T05:30:25+00:00",
+   "checked_at": "2026-12-12T11:31:11+00:00",
+   "last_success": "2026-12-12T11:31:11+00:00",
    "consecutive_failures": 0,
    "days": {
-    "2026-12-11": {
+    "2026-12-12": {
      "status": "ok",
      "reason": null
     },
-    "2026-12-12": {
+    "2026-12-13": {
+     "status": "ok",
+     "reason": null
+    },
+    "2026-12-14": {
+     "status": "ok",
+     "reason": null
+    },
+    "2026-12-15": {
+     "status": "ok",
+     "reason": null
+    },
+    "2026-12-16": {
+     "status": "ok",
+     "reason": null
+    },
+    "2026-12-17": {
+     "status": "ok",
+     "reason": null
+    },
+    "2026-12-18": {
      "status": "ok",
      "reason": null
     }
@@ -18,15 +38,19 @@
   },
   "ucla": {
    "status": "ok",
-   "checked_at": "2026-12-12T05:30:25+00:00",
-   "last_success": "2026-12-12T05:30:25+00:00",
+   "checked_at": "2026-12-12T11:31:11+00:00",
+   "last_success": "2026-12-12T11:31:11+00:00",
    "consecutive_failures": 0,
    "days": {
-    "2026-12-11": {
+    "2026-12-12": {
+     "status": "closed",
+     "reason": "no menu items on page"
+    },
+    "2026-12-13": {
      "status": "ok",
      "reason": null
     },
-    "2026-12-12": {
+    "2026-12-14": {
      "status": "ok",
      "reason": null
     }
@@ -34,15 +58,35 @@
   },
   "ucsb": {
    "status": "ok",
-   "checked_at": "2026-12-12T05:30:25+00:00",
-   "last_success": "2026-12-12T05:30:25+00:00",
+   "checked_at": "2026-12-12T11:31:11+00:00",
+   "last_success": "2026-12-12T11:31:11+00:00",
    "consecutive_failures": 0,
    "days": {
-    "2026-12-11": {
-     "status": "ok",
+    "2026-12-12": {
+     "status": "closed",
      "reason": null
     },
-    "2026-12-12": {
+    "2026-12-13": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-14": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-15": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-16": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-17": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-18": {
      "status": "closed",
      "reason": null
     }
@@ -50,15 +94,35 @@
   },
   "ucsc": {
    "status": "ok",
-   "checked_at": "2026-12-12T05:30:25+00:00",
-   "last_success": "2026-12-12T05:30:25+00:00",
+   "checked_at": "2026-12-12T11:31:11+00:00",
+   "last_success": "2026-12-12T11:31:11+00:00",
    "consecutive_failures": 0,
    "days": {
-    "2026-12-11": {
-     "status": "ok",
+    "2026-12-12": {
+     "status": "closed",
      "reason": null
     },
-    "2026-12-12": {
+    "2026-12-13": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-14": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-15": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-16": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-17": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-18": {
      "status": "closed",
      "reason": null
     }
@@ -66,31 +130,71 @@
   },
   "ucr": {
    "status": "ok",
-   "checked_at": "2026-12-12T05:30:25+00:00",
-   "last_success": "2026-12-12T05:30:25+00:00",
+   "checked_at": "2026-12-12T11:31:11+00:00",
+   "last_success": "2026-12-12T11:31:11+00:00",
    "consecutive_failures": 0,
    "days": {
-    "2026-12-11": {
+    "2026-12-12": {
      "status": "ok",
      "reason": null
     },
-    "2026-12-12": {
-     "status": "ok",
+    "2026-12-13": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-14": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-15": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-16": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-17": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-18": {
+     "status": "closed",
      "reason": null
     }
    }
   },
   "ucsd": {
    "status": "ok",
-   "checked_at": "2026-12-12T05:30:25+00:00",
-   "last_success": "2026-12-12T05:30:25+00:00",
+   "checked_at": "2026-12-12T11:31:11+00:00",
+   "last_success": "2026-12-12T11:31:11+00:00",
    "consecutive_failures": 0,
    "days": {
-    "2026-12-11": {
+    "2026-12-12": {
      "status": "ok",
      "reason": null
     },
-    "2026-12-12": {
+    "2026-12-13": {
+     "status": "ok",
+     "reason": null
+    },
+    "2026-12-14": {
+     "status": "ok",
+     "reason": null
+    },
+    "2026-12-15": {
+     "status": "ok",
+     "reason": null
+    },
+    "2026-12-16": {
+     "status": "ok",
+     "reason": null
+    },
+    "2026-12-17": {
+     "status": "ok",
+     "reason": null
+    },
+    "2026-12-18": {
      "status": "ok",
      "reason": null
     }
@@ -98,14 +202,10 @@
   },
   "ucd": {
    "status": "ok",
-   "checked_at": "2026-12-12T05:30:25+00:00",
-   "last_success": "2026-12-12T05:30:25+00:00",
+   "checked_at": "2026-12-12T11:31:11+00:00",
+   "last_success": "2026-12-12T11:31:11+00:00",
    "consecutive_failures": 0,
    "days": {
-    "2026-12-11": {
-     "status": "ok",
-     "reason": null
-    },
     "2026-12-12": {
      "status": "closed",
      "reason": null
@@ -114,15 +214,35 @@
   },
   "uci": {
    "status": "ok",
-   "checked_at": "2026-12-12T05:30:25+00:00",
-   "last_success": "2026-12-12T05:30:25+00:00",
+   "checked_at": "2026-12-12T11:31:11+00:00",
+   "last_success": "2026-12-12T11:31:11+00:00",
    "consecutive_failures": 0,
    "days": {
-    "2026-12-11": {
-     "status": "ok",
+    "2026-12-12": {
+     "status": "closed",
      "reason": null
     },
-    "2026-12-12": {
+    "2026-12-13": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-14": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-15": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-16": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-17": {
+     "status": "closed",
+     "reason": null
+    },
+    "2026-12-18": {
      "status": "closed",
      "reason": null
     }
@@ -130,14 +250,10 @@
   },
   "ucm": {
    "status": "ok",
-   "checked_at": "2026-12-12T05:30:25+00:00",
-   "last_success": "2026-12-12T05:30:25+00:00",
+   "checked_at": "2026-12-12T11:31:11+00:00",
+   "last_success": "2026-12-12T11:31:11+00:00",
    "consecutive_failures": 0,
    "days": {
-    "2026-12-11": {
-     "status": "ok",
-     "reason": null
-    },
     "2026-12-12": {
      "status": "ok",
      "reason": null
@@ -145,5 +261,5 @@
    }
   }
  },
- "generated_at": "2026-12-12T05:30:25+00:00"
+ "generated_at": "2026-12-12T11:31:11+00:00"
 }
