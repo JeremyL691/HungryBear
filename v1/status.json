@@ -2,8 +2,8 @@
  "campuses": {
   "ucb": {
    "status": "ok",
-   "checked_at": "2027-01-01T21:30:13+00:00",
-   "last_success": "2027-01-01T21:30:13+00:00",
+   "checked_at": "2027-01-01T23:33:14+00:00",
+   "last_success": "2027-01-01T23:33:14+00:00",
    "consecutive_failures": 0,
    "days": {
     "2027-01-01": {
@@ -18,8 +18,8 @@
   },
   "ucla": {
    "status": "ok",
-   "checked_at": "2027-01-01T21:30:13+00:00",
-   "last_success": "2027-01-01T21:30:13+00:00",
+   "checked_at": "2027-01-01T23:33:14+00:00",
+   "last_success": "2027-01-01T23:33:14+00:00",
    "consecutive_failures": 0,
    "days": {
     "2027-01-01": {
@@ -34,8 +34,8 @@
   },
   "ucsb": {
    "status": "ok",
-   "checked_at": "2027-01-01T21:30:13+00:00",
-   "last_success": "2027-01-01T21:30:13+00:00",
+   "checked_at": "2027-01-01T23:33:14+00:00",
+   "last_success": "2027-01-01T23:33:14+00:00",
    "consecutive_failures": 0,
    "days": {
     "2027-01-01": {
@@ -50,8 +50,8 @@
   },
   "ucsc": {
    "status": "ok",
-   "checked_at": "2027-01-01T21:30:13+00:00",
-   "last_success": "2027-01-01T21:30:13+00:00",
+   "checked_at": "2027-01-01T23:33:14+00:00",
+   "last_success": "2027-01-01T23:33:14+00:00",
    "consecutive_failures": 0,
    "days": {
     "2027-01-01": {
@@ -65,25 +65,25 @@
    }
   },
   "ucr": {
-   "status": "ok",
-   "checked_at": "2027-01-01T21:30:13+00:00",
+   "status": "broken",
+   "checked_at": "2027-01-01T23:33:14+00:00",
    "last_success": "2027-01-01T21:30:13+00:00",
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "days": {
     "2027-01-01": {
-     "status": "closed",
-     "reason": null
+     "status": "broken",
+     "reason": "FetchError: GET https://foodpro.ucr.edu/foodpro/location.aspx failed: ConnectTimeout: timed out"
     },
     "2027-01-02": {
-     "status": "closed",
-     "reason": null
+     "status": "broken",
+     "reason": "FetchError: GET https://foodpro.ucr.edu/foodpro/location.aspx failed: ConnectTimeout: timed out"
     }
    }
   },
   "ucsd": {
    "status": "ok",
-   "checked_at": "2027-01-01T21:30:13+00:00",
-   "last_success": "2027-01-01T21:30:13+00:00",
+   "checked_at": "2027-01-01T23:33:14+00:00",
+   "last_success": "2027-01-01T23:33:14+00:00",
    "consecutive_failures": 0,
    "days": {
     "2027-01-01": {
@@ -98,8 +98,8 @@
   },
   "ucd": {
    "status": "ok",
-   "checked_at": "2027-01-01T21:30:13+00:00",
-   "last_success": "2027-01-01T21:30:13+00:00",
+   "checked_at": "2027-01-01T23:33:14+00:00",
+   "last_success": "2027-01-01T23:33:14+00:00",
    "consecutive_failures": 0,
    "days": {
     "2027-01-01": {
@@ -114,8 +114,8 @@
   },
   "uci": {
    "status": "ok",
-   "checked_at": "2027-01-01T21:30:13+00:00",
-   "last_success": "2027-01-01T21:30:13+00:00",
+   "checked_at": "2027-01-01T23:33:14+00:00",
+   "last_success": "2027-01-01T23:33:14+00:00",
    "consecutive_failures": 0,
    "days": {
     "2027-01-01": {
@@ -130,8 +130,8 @@
   },
   "ucm": {
    "status": "ok",
-   "checked_at": "2027-01-01T21:30:13+00:00",
-   "last_success": "2027-01-01T21:30:13+00:00",
+   "checked_at": "2027-01-01T23:33:14+00:00",
+   "last_success": "2027-01-01T23:33:14+00:00",
    "consecutive_failures": 0,
    "days": {
     "2027-01-01": {
@@ -145,5 +145,5 @@
    }
   }
  },
- "generated_at": "2027-01-01T21:30:13+00:00"
+ "generated_at": "2027-01-01T23:33:14+00:00"
 }
